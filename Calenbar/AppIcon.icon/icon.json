@@ -1,0 +1,61 @@
+{
+  "color-space-for-untagged-svg-colors": "display-p3",
+  "features": [
+    "refractivity",
+    "specular-location"
+  ],
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.98039,0.97255,0.96078,1.00000",
+      "extended-srgb:0.89020,0.87451,0.85882,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "blur-material": 0.4,
+      "lighting": "individual",
+      "name": "Foreground",
+      "refractivity": {
+        "depth": 0.35,
+        "enabled": true,
+        "strength": 0.5
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.25
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.12
+      },
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "04-calendar-glyph.svg",
+          "name": "Calendar Glyph"
+        },
+        {
+          "glass": true,
+          "image-name": "05-purple-pill.svg",
+          "name": "Purple Pill"
+        },
+        {
+          "glass": true,
+          "image-name": "03-calendar-pill.svg",
+          "name": "Calendar Pill"
+        },
+        {
+          "glass": true,
+          "image-name": "02-menubar-plate.svg",
+          "name": "Menu Bar Plate"
+        }
+      ]
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
